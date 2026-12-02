@@ -84,7 +84,7 @@ repos:
         types: [markdown]
         files: \.md$
   - repo: https://github.com/rubocop/rubocop
-    rev: c7dbe736e21d191d439eed1d734b5a15adeac190  # frozen: v1.92.3
+    rev: 23584ab19744a1327e4890a8013fae7e37cd5ff2  # frozen: v1.93.0
     hooks:
       - id: rubocop
         name: run rubocop
