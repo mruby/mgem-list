@@ -1,0 +1,10 @@
+name: mruby-gpu-image
+description: GPU image processing for mruby (filters, geometric transforms, colormaps, and PNG I/O)
+author: Yuji Teshima
+website: https://github.com/yujiteshima/mruby-gpu-image
+protocol: git
+repository: https://github.com/yujiteshima/mruby-gpu-image.git
+branch: main
+dependencies:
+  - mruby-gpu-narray
+license: MIT
