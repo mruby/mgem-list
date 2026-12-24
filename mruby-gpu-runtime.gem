@@ -1,0 +1,8 @@
+name: mruby-gpu-runtime
+description: Vulkan Compute runtime shared by mruby GPU gems (device, buffers, batched dispatch)
+author: Yuji Teshima
+website: https://github.com/yujiteshima/mruby-gpu-runtime
+protocol: git
+repository: https://github.com/yujiteshima/mruby-gpu-runtime.git
+branch: main
+license: MIT
