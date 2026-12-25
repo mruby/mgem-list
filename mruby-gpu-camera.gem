@@ -1,0 +1,10 @@
+name: mruby-gpu-camera
+description: Camera frames as GPU arrays for mruby (V4L2 capture, YUYV luma and GPU RGB as GPU::UInt8)
+author: Yuji Teshima
+website: https://github.com/yujiteshima/mruby-gpu-camera
+protocol: git
+repository: https://github.com/yujiteshima/mruby-gpu-camera.git
+branch: main
+dependencies:
+  - mruby-gpu-narray
+license: MIT
